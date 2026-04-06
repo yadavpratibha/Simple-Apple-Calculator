@@ -2,3 +2,50 @@
     margin: 0;
     padding: 0;
 }
+
+body{
+    background-color: black;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    height: 91vh;
+    width: 25vw;
+    margin: 15px auto;
+    border: 2px solid #323336;
+    padding: 10px;
+    border-radius: 25px;
+}
+
+input{
+    flex-grow: 1;
+    background-color: black;
+    color: white;
+    text-align: end;
+    border: black;
+    border-radius: 25px;
+    outline: none;
+}
+
+.button-grid{
+    flex-grow: 2;
+    display: grid;
+    grid-template-rows: 1fr 1fr 1fr 1fr 1fr;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 5px;
+    padding: 10px;
+}
+
+button{
+    border-radius: 50%;
+    background-color: #1b1b1b;
+    outline: none;
+    border: black;
+}
+
+#zero{
+    grid-column: span 2;
+    border-radius: 80px;
+}
+
