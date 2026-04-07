@@ -9,46 +9,61 @@ body{
 }
 
 .container{
-    height: 91vh;
-    width: 100%;            /*On small screens shrinks to fit */
-    max-width: 310px;       /*On large screens → max 310px*/
+    height: 95vh;
+    width: 310px;
     margin: 20px auto;
     border: 2px solid #323336;
-    padding: 10px;
-    border-radius: 25px;
+    border-radius: 30px;
+
     display: flex;
     flex-direction: column;
 }
 
 input{
     flex-grow: 1;
-    background-color: black;
-    color: white;
-    text-align: end;
-    border: black;
-    border-radius: 25px;
-    outline: none;
-    font-size: 50px;
+
     margin: 20px;
+    border: 2px solid black;
+    border-radius: 20px;
+    outline: none;
+    background-color: black;
+    color: beige;
+    outline: none;
+
+    /* padding: 10px; */
+    font-size: 40px;
+    text-align: right;
 }
 
 .button-grid{
     flex-grow: 2;
     display: grid;
-    grid-template-rows: 1fr 1fr 1fr 1fr 1fr;
     grid-template-columns: 1fr 1fr 1fr 1fr;
-    gap: 8px;
-    /* padding: 10px; */
+    grid-template-rows: 1fr 1fr 1fr 1fr 1fr ;
+    
+    gap: 5px;
+    margin: 10px;
 }
 
 button{
     border-radius: 50%;
-    background-color: #1b1b1b;
+    border: 2px solid black;
     outline: none;
-    border: black;
-    color: white;
-    font-size: 30px;
+
+    background-color: #1b1b1b;
+    font-size: 31px;
+    color: beige;
+
     cursor: pointer;
+}
+
+.light-grey{
+    background-color: #5d5d5e;
+    color: black;
+}
+
+.orange{
+    background-color: rgb(243, 113, 7);
 }
 
 #zero{
@@ -56,12 +71,15 @@ button{
     border-radius: 80px;
 }
 
-.light-grey{
-    background-color:  #58595e;
-    color: black;
-}
 
-.orange{
-    background-color: rgb(243,117,7);
-}
+
+
+
+
+
+
+
+
+
+
 
