@@ -2,13 +2,11 @@
 
 A sleek and responsive calculator inspired by the Apple iOS calculator design. Built using HTML, CSS, and JavaScript, this project focuses on clean UI and basic functionality.
 
----
 
 ## 📸 Preview
 
 ![Calculator Preview](./Screenshot.jpg)
 
----
 
 ## 🚀 Features
 
@@ -19,7 +17,6 @@ A sleek and responsive calculator inspired by the Apple iOS calculator design. B
 - Error handling for invalid expressions  
 - Clear (C) button functionality  
 
----
 
 ## 🛠️ Tech Stack
 
@@ -27,7 +24,6 @@ A sleek and responsive calculator inspired by the Apple iOS calculator design. B
 - CSS3 – Styling & Layout (Flexbox + Grid)  
 - JavaScript (Vanilla JS) – Functionality  
 
----
 
 ## ⚙️ How It Works
 
@@ -36,7 +32,6 @@ A sleek and responsive calculator inspired by the Apple iOS calculator design. B
 - eval() is used to calculate expressions  
 - Try-catch handles invalid expressions safely  
 
----
 
 ## 🧠 Key Learnings
 
